@@ -1462,7 +1462,7 @@ func formatTelegramMessage(
 
 	builder.WriteString(
 		fmt.Sprintf(
-			"\n📊 🟢 %d · 🟡 %d · 🔴 %d — %d fayl\n",
+			"\n📊 🟢 %d qo'shildi · 🟡 %d o'zgartirildi · 🔴 %d o'chirildi — %d fayl\n",
 			added,
 			modified,
 			removed,

@@ -208,7 +208,7 @@ func TestFormatDeployMessageListsCommits(t *testing.T) {
 		"d3afbaa",
 		"menyuda papka",
 		"👤 samandar-hodiev",
-		"🟢 1 · 🟡 19 · 🔴 1 — 21 fayl",
+		"🟢 1 qo'shildi · 🟡 19 o'zgartirildi · 🔴 1 o'chirildi — 21 fayl",
 		"🌿 main",
 		"20.11.2026",
 	} {

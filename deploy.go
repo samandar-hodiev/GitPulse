@@ -493,7 +493,7 @@ func commitEntry(record PushRecord) string {
 		details = append(
 			details,
 			fmt.Sprintf(
-				"🟢 %d · 🟡 %d · 🔴 %d — %d fayl",
+				"🟢 %d qo'shildi · 🟡 %d o'zgartirildi · 🔴 %d o'chirildi — %d fayl",
 				record.Added,
 				record.Modified,
 				record.Removed,
