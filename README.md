@@ -237,7 +237,7 @@ Push va deploy birinchi qatordanoq ajralib turadi.
 Kalendar paneli oqimda edi va ochilganda butun Dinamika kartochkasini
 pastga cho'zardi. Endi u tugma ostida suzadi.
 
-📊 🟢 1 · 🟡 2 · 🔴 0 — 3 fayl
+📊 🟢 1 qo'shildi · 🟡 2 o'zgartirildi · 🔴 0 o'chirildi — 3 fayl
 ▸ 🟢 web/src/components/Calendar.tsx
   🟡 web/src/app/page.tsx
   🟡 web/src/lib/routes.ts
@@ -266,11 +266,11 @@ trailerlar esa tashlanadi.
 
 ▌🔖 5b149a4 · 🌿 main · 🕐 20.11.2026 17:12
 ▌fix(auth): til almashganda ekran lipillamaydi
-▌👤 samandar-hodiev  ·  🟢 0 · 🟡 1 · 🔴 0 — 1 fayl
+▌👤 samandar-hodiev  ·  🟢 0 qo'shildi · 🟡 1 o'zgartirildi · 🔴 0 o'chirildi — 1 fayl
 ▌
 ▌🔖 6ca982c · 🌿 main · 🕐 20.11.2026 17:07
 ▌feat(console): bosh panel grafigi — tepada, 24 soat va kalendar
-▌👤 samandar-hodiev  ·  🟢 8 · 🟡 19 · 🔴 0 — 27 fayl
+▌👤 samandar-hodiev  ·  🟢 8 qo'shildi · 🟡 19 o'zgartirildi · 🔴 0 o'chirildi — 27 fayl
 
 🕐 Deploy: 20.11.2026 19:41
 
